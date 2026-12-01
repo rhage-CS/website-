@@ -156,6 +156,8 @@ h3.sub{font-style:italic;color:var(--orange);letter-spacing:.06em;font-size:1.3r
 
 /* featured cards */
 .feature{grid-column:1/-1}
+.grid.wide{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.grid.wide{grid-template-columns:1fr}}
 .feature-top{display:grid;grid-template-columns:1.4fr 1fr;align-items:start}
 .feature-top .body{padding:26px;background:linear-gradient(90deg,rgba(200,22,29,.08),transparent 40%)}
 @media(max-width:860px){.feature-top{grid-template-columns:1fr}}
@@ -276,8 +278,9 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
     <div class="eyebrow">Sound Design</div>
     <h2>Sound Design</h2>
     <p class="intro">Sound redesigns, foley and audio production work.</p>
-    <div class="grid">
-      <div class="card">
+    <div class="grid wide">
+      <div class="card feature">
+        <div class="feature-top">
         <div class="media"><video controls preload="none" playsinline poster="foley-fungi.jpg" aria-label="Foley Fungi"><source src="foley-fungi.mp4" type="video/mp4"></video></div>
         <div class="body">
           <div class="role">Foley · Original Recording · Personal Project</div>
@@ -287,11 +290,12 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
           <p>With no library sounds to fall back on, the project came down to performance and editing: finding materials that sell the motion on screen and shaping them to sync with the picture. It taught me how much of good foley comes from experimenting with props and how the right edit makes a sound feel natural.</p>
           <div class="tags"><span class="tag">Foley</span><span class="tag">Recording</span><span class="tag">Sound Design</span><span class="tag">Editing to Picture</span><span class="tag">Reaper</span><span class="tag">Audacity</span></div>
         </div>
+        </div>
       </div>
     </div>
     <h3 class="sub">Redesign Segments</h3>
     <p class="sub-intro">I strip the original audio from a clip and rebuild the sound from scratch.</p>
-    <div class="grid">
+    <div class="grid wide">
       <div class="card">
         <div class="media"><video controls preload="none" playsinline poster="arcane-redesign.jpg" aria-label="Arcane Season 1 sound redesign"><source src="arcane-redesign.mp4" type="video/mp4"></video></div>
         <div class="body">
