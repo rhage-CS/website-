@@ -387,16 +387,20 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
           </div>
         </div>
       </div>
-      <div class="card feature" id="final-transmission">
+      <div class="card feature" id="heart-of-the-dungeon">
         <div class="feature-top">
-          <div class="media"><iframe src="https://www.loom.com/embed/6b57e1e1b4df4c7cb69b907d11781668" title="Final Transmission walkthrough" allowfullscreen loading="lazy"></iframe></div>
+          <div class="media"><img src="d3-heart-of-the-dungeon.jpg" alt="Heart of the Dungeon: the island grid next to the inventory and recipe panel" loading="lazy" style="object-fit:contain;background:#0c0a0a"></div>
           <div class="body">
-            <div class="role">Level Designer · 3-Person Team · 5 Weeks</div>
-            <h3>Final Transmission</h3>
-            <p class="hook">A 3D walking simulator built by a three-person team in a five-week sprint.</p>
-            <p>As level designer, I owned the map's layout and flow, planning it in Photoshop and modeling it in Maya before bringing it into the engine. I used terrain and building placement to guide players without waypoints, and designed the lighthouse objective as a landmark visible across the map. I refined the layout through playtesting wherever players got lost.</p>
-            <div class="tags"><span class="tag">Level Design</span><span class="tag">Maya</span><span class="tag">Photoshop</span><span class="tag">Playtesting</span></div>
-            <div class="actions"><a class="btn" href="https://github.com/rhage-CS/Walking-Sim-Project" target="_blank" rel="noopener">View code</a></div>
+            <div class="role">Technical Game Design · Progression Systems · CMPM 121</div>
+            <h3>Heart of the Dungeon</h3>
+            <p class="hook">A crafting and progression game where each tool you craft unlocks the next biome, leading to the Heart of the Dungeon.</p>
+            <p>I designed and built the progression gating, locking each biome behind the tool that opens it, along with the gathering and inventory loop that feeds the crafting economy. I wrote a solvability check that confirms every recipe and area can be reached from a fresh start. During playtesting I found a soft-lock where crafting could trap the player in the dungeon, redesigned the crafting rules to prevent it, and added a regression test so it can't return.</p>
+            <p>The project followed technical design practices used by larger studios: rules kept separate from presentation, data-driven recipes and barriers that can be tuned in a single line, and automated tests on every change. I also designed the recipe panel UI and wrote the test plan and documentation.</p>
+            <div class="tags"><span class="tag">Systems Design</span><span class="tag">Progression Design</span><span class="tag">Data-Driven Design</span><span class="tag">TypeScript</span><span class="tag">Phaser</span><span class="tag">Automated Testing</span></div>
+            <div class="actions">
+              <a class="btn primary" href="https://danpokhrel.github.io/D3/" target="_blank" rel="noopener">Play in browser</a>
+              <a class="btn" href="https://github.com/danpokhrel/D3" target="_blank" rel="noopener">View code</a>
+            </div>
           </div>
         </div>
       </div>
@@ -413,6 +417,19 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
               <a class="btn primary" href="https://phoenixmay23.github.io/cmpm121--D1/" target="_blank" rel="noopener">Play in browser</a>
               <a class="btn" href="https://github.com/Phoenixmay23/cmpm121--D1" target="_blank" rel="noopener">View code</a>
             </div>
+          </div>
+        </div>
+      </div>
+      <div class="card feature" id="final-transmission">
+        <div class="feature-top">
+          <div class="media"><iframe src="https://www.loom.com/embed/6b57e1e1b4df4c7cb69b907d11781668" title="Final Transmission walkthrough" allowfullscreen loading="lazy"></iframe></div>
+          <div class="body">
+            <div class="role">Level Designer · 3-Person Team · 5 Weeks</div>
+            <h3>Final Transmission</h3>
+            <p class="hook">A 3D walking simulator built by a three-person team in a five-week sprint.</p>
+            <p>As level designer, I owned the map's layout and flow, planning it in Photoshop and modeling it in Maya before bringing it into the engine. I used terrain and building placement to guide players without waypoints, and designed the lighthouse objective as a landmark visible across the map. I refined the layout through playtesting wherever players got lost.</p>
+            <div class="tags"><span class="tag">Level Design</span><span class="tag">Maya</span><span class="tag">Photoshop</span><span class="tag">Playtesting</span></div>
+            <div class="actions"><a class="btn" href="https://github.com/rhage-CS/Walking-Sim-Project" target="_blank" rel="noopener">View code</a></div>
           </div>
         </div>
       </div>
