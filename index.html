@@ -54,7 +54,7 @@ nav ul a:hover::after{opacity:1;transform:translateX(4px)}
 
 /* hero poster */
 .poster{position:relative;overflow:hidden;background:var(--red) radial-gradient(rgba(0,0,0,.18) 1px,transparent 1.4px) 0 0/6px 6px;color:var(--paper)}
-.poster-grid{position:relative;display:grid;grid-template-columns:1fr;gap:40px;align-items:end;padding-top:70px;padding-bottom:60px}
+.poster-grid{position:relative;display:grid;grid-template-columns:1fr;gap:40px;align-items:end;padding-top:20px;padding-bottom:60px}
 
 .code{display:inline-block;transform:skewX(-8deg);font:italic 600 1.05rem var(--display);letter-spacing:.06em;color:var(--ink);margin-bottom:10px}
 .c{color:var(--paper)}
@@ -111,9 +111,9 @@ nav ul a:hover::after{opacity:1;transform:translateX(4px)}
 .snap-links .ico{width:16px;height:16px;color:currentColor}
 @media(max-width:760px){.snapshot{grid-template-columns:1fr}}
 
-.hero-left{position:absolute;left:0;top:0;bottom:0;width:max(0px,calc((100% - 1100px) / 2 + 4px));overflow:hidden;pointer-events:none}
+.hero-left{position:absolute;left:0;top:-50px;bottom:50px;width:max(0px,calc((100% - 1100px) / 2 + 4px));overflow:hidden;pointer-events:none}
 .hero-bg,.hero-left,.hero-mid{opacity:.6}
-.hero-bg{position:absolute;top:0;right:0;width:760px;height:1100px;pointer-events:none}
+.hero-bg{position:absolute;top:-50px;right:0;width:760px;height:1100px;pointer-events:none}
 /* schematic grid + edge rulers drawn as CSS so they span any width without scaling */
 .poster::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(244,239,230,.14) 1px,transparent 1px) 0 0/80px 80px,linear-gradient(90deg,rgba(244,239,230,.14) 1px,transparent 1px) 0 0/80px 80px,linear-gradient(rgba(244,239,230,.06) 1px,transparent 1px) 0 40px/80px 80px,linear-gradient(90deg,rgba(244,239,230,.06) 1px,transparent 1px) 40px 0/80px 80px,repeating-linear-gradient(90deg,rgba(244,239,230,.4) 0 1px,transparent 1px 10px) left bottom/100% 10px no-repeat,repeating-linear-gradient(rgba(244,239,230,.4) 0 1px,transparent 1px 10px) right top/10px 100% no-repeat,repeating-linear-gradient(rgba(244,239,230,.3) 0 1px,transparent 1px 10px) left top/10px 100% no-repeat}
 .poster .wrap{position:relative;z-index:1}
