@@ -212,6 +212,19 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
 
 @keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.jv-ov .media{aspect-ratio:auto;height:100%;min-height:320px}
+.jv-ov .media img{object-fit:cover}
+.jv-ov .body{padding:26px}
+.ov-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
+.ov-stats div{border:1px solid var(--line);padding:12px;position:relative}
+.ov-stats div:before{content:"";position:absolute;left:-1px;top:-1px;width:9px;height:9px;border-left:2px solid #f2c230;border-top:2px solid #f2c230}
+.ov-stats b{display:block;font:700 1.5rem/1 "Oswald",sans-serif;color:#fff}
+.ov-stats span{display:block;font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.35}
+.ov-paper{border:1px solid var(--line);padding:12px 14px;margin:16px 0 4px;position:relative}.ov-paper:before{content:"";position:absolute;left:-1px;top:-1px;width:9px;height:9px;border-left:2px solid #f2c230;border-top:2px solid #f2c230}.ov-paper b{display:block;font:700 1.15rem "Oswald",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff}.ov-paper span{display:block;font-size:.84rem;color:var(--muted);margin-top:4px}
+.btn-solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn-solid:hover{background:#fff;color:var(--red);border-color:#fff}
+@media(max-width:860px){.jv-ov .media{min-height:0;aspect-ratio:16/9}.ov-stats{grid-template-columns:1fr 1fr 1fr}}
 </style>
 </head>
 <body id="top">
@@ -474,6 +487,22 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-
     <h2>Game AI Research</h2>
     <p class="intro">I'm a Game AI Undergraduate Research Assistant in the Augmented Design Lab at UC Santa Cruz, led by <a href="https://users.soe.ucsc.edu/~ejw/" target="_blank" rel="noopener">Professor Jim Whitehead</a>. I work on a 7-person team running design probes on how AI models can play games and act as NPCs. We present our progress every two weeks, and I help keep the team's tasks on track.</p>
     <div class="grid">
+      <div class="card feature jv-ov">
+        <div class="feature-top">
+          <div class="media"><img src="jevler-survivaler.jpg" alt="Survivaler, the team's colony-survival testbed, with AI-controlled characters" loading="lazy"></div>
+          <div class="body">
+            <span class="status now">Main project · Paper in progress</span>
+            <div class="role">AI Characters · Prompt Engineering · Fall 2026</div>
+            <h3>The Jevler: Fast AI for Game Characters</h3>
+            <p class="hook">Can a small, fast AI model play a believable game character, one that completes goals, works with others and sticks to a personality?</p>
+            <p>Our 7-person team tested Jev, TypeSafe AI's fast action-picking model, across Pac-Man, our own colony-survival game Survivaler and NeuralMMO. As the team's prompt engineer, I tested how we write instructions to the AI and found the prompt that helped NPCs reach the most goals.</p>
+            <div class="ov-paper"><b>Paper in progress</b><span>Submitting to FDG (Foundations of Digital Games) · Abstract due Jan 4 · Full paper due Jan 11</span></div>
+            <div class="tags"><span class="tag">AI Characters</span><span class="tag">Prompt Engineering</span><span class="tag">Benchmarking</span><span class="tag">Experiment Design</span><span class="tag">Jev</span></div>
+            <div class="actions"><a class="btn btn-solid" href="jevler.html">View full project details →</a> <a class="btn" href="https://github.com/CMPM118-Jev-Team" target="_blank" rel="noopener">Team GitHub</a></div>
+          </div>
+        </div>
+      </div>
+
 
       <div class="card">
         <div class="body">
