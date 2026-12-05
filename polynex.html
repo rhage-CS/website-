@@ -367,17 +367,18 @@ footer .wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wr
             <div class="role">Audio Design · Implementation</div>
             <h3>Audio Process</h3>
             <p class="hook">Designing and implementing all game audio as the team's sole audio designer.</p>
-            <p>The goal for audio was clear player feedback: in a turn-based game, every ability, hit and outcome needs a distinct sound so players can read what happened without checking the screen. I created 20+ original assets and implemented them with parameter-driven FMOD events tied to combat state.</p>
+            <p>Polynex is set in Alterra, a medieval fantasy world of warring kingdoms, knights and magic. The audio direction had two goals: match that setting, and give players clear feedback. In a turn-based game, every ability, hit and outcome needs a distinct sound so players can tell what happened without checking the screen. I created 20+ original assets and implemented them with parameter-driven FMOD events tied to combat state.</p>
           </div>
           <dl class="jv-meta">
             <dt>Brief</dt><dd>Create and implement all game audio for a turn-based strategy demo</dd>
+            <dt>Setting</dt><dd>Medieval fantasy: kingdoms, armored knights and magic</dd>
             <dt>Assets</dt><dd>20+ original assets: voiced ability callouts, hit impacts, environmental layers</dd>
             <dt>Middleware</dt><dd>FMOD, integrated in Unity</dd>
-            <dt>Editing</dt><dd>Pro Tools, Audacity</dd>
+            <dt>Audio software</dt><dd>Pro Tools, Reaper, Audacity</dd>
           </dl>
         </div>
         <div class="jv-h">Process breakdown</div>
-        <div class="sd-steps"><div class="sd-step"><h4>Audio direction</h4><p>Defined the audio direction for the game so ability callouts, impacts and environmental sound followed one consistent style.</p></div><div class="sd-step"><h4>Asset list</h4><p>Listed every gameplay event that needed sound, including abilities, attacks, hits and environment, to scope the asset count.</p></div><div class="sd-step"><h4>Asset creation</h4><p>Recorded and edited 20+ assets in Pro Tools and Audacity, including voiced ability callouts, hit impacts and environmental layers.</p></div><div class="sd-step"><h4>Library and naming</h4><p>Set up a shared sound library with a consistent naming convention so assets were easy to find and replace as the game grew.</p></div><div class="sd-step"><h4>FMOD event setup</h4><p>Built FMOD events with parameters so playback changes based on combat state, giving distinct feedback for each action and outcome.</p></div><div class="sd-step"><h4>Unity integration</h4><p>Worked with the backend developer to trigger FMOD events from game state and turn logic, so each sound plays at the correct point in a turn.</p></div></div>
+        <div class="sd-steps"><div class="sd-step"><h4>Audio direction and spotting</h4><p>Based the audio direction on the game's medieval fantasy setting, the world of Alterra, with armored knights, rival kingdoms and magic. I split the palette into two families, physical combat from metal, leather and wood sources and magic from processed sources, so players can tell a sword hit from a spell by sound alone. I then listed every unit action, ability and turn event that needed sound and tagged each as physical, magic, voice or environment to set the asset count and order of work.</p></div><div class="sd-step"><h4>Combat and magic design in Pro Tools</h4><p>Built weapon and armor sounds in Pro Tools from three layers: a swing or movement layer, a contact layer for the metal or wood impact, and a short tail. I shaped each layer with EQ 7-Band and Dyn3 Compressor/Limiter so impacts cut through without clipping when several units act at once. Magic abilities used layered sources processed with Pitch II, filtering and D-Verb so they sit outside the physical palette, with a different layer combination for each ability.</p></div><div class="sd-step"><h4>Voice callouts in Reaper and Audacity</h4><p>Recorded the voiced ability callouts in Reaper and ran noise reduction and click removal on the takes in Audacity. Back in Reaper, I trimmed each line tightly and used ReaEQ and ReaComp so the voice stays intelligible over combat. Each callout was timed to the start of its ability so the voice confirms the player's choice immediately.</p></div><div class="sd-step"><h4>Environment layers and delivery</h4><p>Created low-level ambience layers for the battle scenes to fill the silence between turns without masking combat feedback. All assets were exported to a shared library with a naming convention by category, unit and action, so any sound could be found, replaced or versioned quickly.</p></div><div class="sd-step"><h4>FMOD event setup</h4><p>Imported the assets into FMOD Studio and built one event per action. I used multi instruments with random pitch and volume modulation so repeated attacks do not play the identical sound, and parameters tied to combat state so the event changes based on the outcome, such as a hit, block or miss. Events were routed to group buses for combat, magic, voice and ambience.</p></div><div class="sd-step"><h4>Unity integration and mix</h4><p>Worked with the backend developer to trigger FMOD events from the turn logic through the FMOD for Unity integration, so each sound plays at the correct point in a turn. After playtests, I balanced levels on the FMOD mixer buses and adjusted event timing until every action was clearly audible and the overall mix stayed consistent.</p></div></div>
       </article>
 
       <article class="jv" id="modeling">
@@ -386,40 +387,40 @@ footer .wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wr
             <div class="role">3D Modeling · Animation · Maya</div>
             <h3>Character Modeling &amp; Animation</h3>
             <p class="hook">Turning concept art into low-poly characters that fit the game's art style.</p>
-            <p>I modeled characters from concept sketches into low-poly 3D models in Maya, keeping the flat-shaded, low-polygon style consistent across the roster, then animated them for gameplay and brought them into Unity.</p>
+            <p>I modeled characters from concept sketches into low-poly 3D models in Maya, rigged and animated them for battle actions, and set them up in Unity. Every character follows the same flat-shaded, low-polygon style so the roster stays consistent on screen.</p>
           </div>
           <dl class="jv-meta">
             <dt>Brief</dt><dd>Model and animate playable characters from concept art</dd>
             <dt>Style</dt><dd>Low-poly, flat-shaded</dd>
-            <dt>Software</dt><dd>Maya, Unity</dd>
+            <dt>Software</dt><dd>Maya (modeling, rigging, animation), Unity (import and Animator Controllers)</dd>
           </dl>
         </div>
         <div class="jv-h">Process breakdown</div>
-        <div class="sd-steps"><div class="sd-step"><h4>Reference</h4><p>Placed the concept sketch in the Maya scene as a reference plane to match proportions, armor pieces and silhouette.</p></div><div class="sd-step"><h4>Low-poly modeling</h4><p>Modeled the character with a low polygon count, building armor, helmets and clothing as separate readable shapes.</p></div><div class="sd-step"><h4>Props and weapons</h4><p>Modeled each character’s weapons and shields as separate meshes, such as swords, polearms and kite shields.</p></div><div class="sd-step"><h4>Color and materials</h4><p>Applied flat colors from the team’s palette, using the red, silver and black scheme to identify factions.</p></div><div class="sd-step"><h4>Animation</h4><p>Animated the characters in Maya for gameplay actions in battle.</p></div><div class="sd-step"><h4>Unity export</h4><p>Exported the models and animations to Unity for use in the battle scenes.</p></div></div>
+        <div class="sd-steps"><div class="sd-step"><h4>Modeling from concept in Maya</h4><p>Loaded each concept sketch into Maya as an Image Plane and blocked out the body from polygon primitives to match the sketch's proportions and silhouette. I built armor, helmets and clothing with Extrude and Multi-Cut, keeping the polygon count low and each armor piece a separate, readable shape. Weapons and shields such as swords, polearms and kite shields were modeled as separate meshes so they could be attached to the character later.</p></div><div class="sd-step"><h4>Materials, rigging and animation</h4><p>Assigned flat-color materials from the team's palette, using red, silver and black to identify factions without textures. I built a joint skeleton for each character, bound the mesh to it with skin weights, and keyframed gameplay animations for battle actions. In the Graph Editor, I adjusted timing and added anticipation and follow-through so each action reads clearly at the game's low-poly scale.</p></div><div class="sd-step"><h4>Export and Unity setup</h4><p>Exported models and animations from Maya as FBX files and set the import settings in Unity for scale, materials and animation clips. I set up Animator Controllers with a state for each battle action so the turn logic could trigger the correct animation, then tested each character in the battle scene alongside its FMOD audio events.</p></div></div>
       
         <div class="jv-h">Model walkthrough</div>
         <div class="px-shot">
           <figure><img src="FrontlineGruntLP.png" alt="Frontline Grunt: concept sketch to low-poly model" loading="lazy"></figure>
           <div><div class="n">IMAGE 01</div><h4>Frontline Grunt: concept sketch to low-poly model</h4>
-            <dl><dt>What it shows</dt><dd>The annotated concept sketch next to the finished low-poly model and its kite shield in Maya.</dd><dt>Process</dt><dd>Shows the modeling workflow: the sketch’s notes on helmet, mail, tunic and boots were translated into separate low-poly shapes while keeping the original proportions.</dd><dt>My contribution</dt><dd>Modeling in Maya</dd></dl>
+            <dl><dt>What it shows</dt><dd>The annotated concept sketch next to the finished low-poly model and its kite shield in Maya.</dd><dt>Process</dt><dd>The sketch was loaded into Maya as an Image Plane. Its notes on helmet, mail, tunic and boots were built as separate low-poly shapes with Extrude and Multi-Cut, keeping the original proportions. The kite shield was modeled as its own mesh.</dd><dt>My contribution</dt><dd>Modeling, materials and rigging in Maya</dd></dl>
           </div>
         </div>
         <div class="px-shot">
           <figure><img src="LowPloyKnights.png" alt="Low-poly knight lineup" loading="lazy"></figure>
           <div><div class="n">IMAGE 02</div><h4>Low-poly knight lineup</h4>
-            <dl><dt>What it shows</dt><dd>Three characters with different weapons and silhouettes: a sword and dagger fighter, a halberd knight and an archer.</dd><dt>Process</dt><dd>Checks that each unit type is recognizable by silhouette alone, which matters when many units are on screen during a battle.</dd><dt>My contribution</dt><dd>Modeling in Maya</dd></dl>
+            <dl><dt>What it shows</dt><dd>Three characters with different weapons and silhouettes: a sword and dagger fighter, a halberd knight and an archer.</dd><dt>Process</dt><dd>Each unit type was given a distinct weapon and outline so it is recognizable by silhouette alone when many units are on screen. The lineup was rendered in a single Maya scene to compare proportions side by side.</dd><dt>My contribution</dt><dd>Modeling, materials and rigging in Maya</dd></dl>
           </div>
         </div>
         <div class="px-shot">
           <figure><img src="LowPloyKnight2.png" alt="Knight with shield and sword" loading="lazy"></figure>
           <div><div class="n">IMAGE 03</div><h4>Knight with shield and sword</h4>
-            <dl><dt>What it shows</dt><dd>A knight model with its shield and sword shown as separate meshes.</dd><dt>Process</dt><dd>Weapons and shields were modeled separately so they could be attached to the character for animation in Unity.</dd><dt>My contribution</dt><dd>Modeling in Maya</dd></dl>
+            <dl><dt>What it shows</dt><dd>A knight model with its shield and sword shown as separate meshes.</dd><dt>Process</dt><dd>The sword and shield were modeled as separate meshes and parented to the character's hand joints, so they follow the rig during animation and can be swapped between units in Unity.</dd><dt>My contribution</dt><dd>Modeling, materials and rigging in Maya</dd></dl>
           </div>
         </div>
         <div class="px-shot">
           <figure><img src="LowPloyCharacter.png" alt="Low-poly character model" loading="lazy"></figure>
           <div><div class="n">IMAGE 04</div><h4>Low-poly character model</h4>
-            <dl><dt>What it shows</dt><dd>A dark armored character with spiked pauldrons and a layered, tattered cloak.</dd><dt>Process</dt><dd>Shows a more detailed silhouette built within the same low polygon budget and flat color palette as the rest of the roster.</dd><dt>My contribution</dt><dd>Modeling in Maya</dd></dl>
+            <dl><dt>What it shows</dt><dd>A dark armored character with spiked pauldrons and a layered, tattered cloak.</dd><dt>Process</dt><dd>The spiked pauldrons and layered cloak were built from extruded faces to create a more complex silhouette while staying within the same low polygon budget and flat color palette as the rest of the roster.</dd><dt>My contribution</dt><dd>Modeling, materials and rigging in Maya</dd></dl>
           </div>
         </div>
       </article>
@@ -432,19 +433,19 @@ footer .wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wr
         <div class="px-shot">
           <figure><img src="World%20Map%20Design%20Sketch%201.png" alt="World map, first design sketch" loading="lazy"></figure>
           <div><div class="n">IMAGE 01</div><h4>World map, first design sketch</h4>
-            <dl><dt>What it shows</dt><dd>An illustrated early version of the Alterra world map, with terrain, settlements, ports and numbered regions.</dd><dt>Process</dt><dd>Used to work out the overall layout of continents, seas and islands with the game designer before the regions were finalized.</dd><dt>My contribution</dt><dd>Level design support with the game designer</dd></dl>
+            <dl><dt>What it shows</dt><dd>An illustrated early version of the Alterra world map, with terrain, settlements, ports and numbered regions.</dd><dt>Process</dt><dd>Worked with the game designer to lay out the continents, seas and island chains, mocking up layout changes in Photoshop. Region numbers were sketched directly onto the map so each area could be matched to the world lore before borders were finalized.</dd><dt>My contribution</dt><dd>Level layout with the game designer; mockups in Photoshop</dd></dl>
           </div>
         </div>
         <div class="px-shot">
           <figure><img src="World%20Map%20Design%20Final.png" alt="World map, final design" loading="lazy"></figure>
           <div><div class="n">IMAGE 02</div><h4>World map, final design</h4>
-            <dl><dt>What it shows</dt><dd>The final territory map, with every region numbered and its borders drawn.</dd><dt>Process</dt><dd>Each number matches a nation in the world lore document, such as the Sarkonian Empire, Centoria, the Silver Isles and Qaldür, so map layout and story stay aligned.</dd><dt>My contribution</dt><dd>Level design support with the game designer</dd></dl>
+            <dl><dt>What it shows</dt><dd>The final territory map, with every region numbered and its borders drawn.</dd><dt>Process</dt><dd>Simplified the illustrated map into a flat territory map in Photoshop with drawn borders. Each number matches a nation in the world lore document, such as the Sarkonian Empire, Centoria, the Silver Isles and Qaldür, so map layout and story stay aligned.</dd><dt>My contribution</dt><dd>Level layout with the game designer; mockups in Photoshop</dd></dl>
           </div>
         </div>
         <div class="px-shot">
           <figure><img src="Ingamebattleview.png" alt="In-game battle view" loading="lazy"></figure>
           <div><div class="n">IMAGE 03</div><h4>In-game battle view</h4>
-            <dl><dt>What it shows</dt><dd>The battle scene in Unity: two squads face each other on the grid, with health bars above each unit and colored rings marking the active selection and target.</dd><dt>Process</dt><dd>Shows the low-poly character models and animations running in-engine. This is the scene where the FMOD combat events play: ability callouts, hit impacts and environmental layers trigger from the turn logic.</dd><dt>My contribution</dt><dd>Character models and animation; all audio in this scene</dd></dl>
+            <dl><dt>What it shows</dt><dd>The battle scene in Unity: two squads face each other on the grid, with health bars above each unit and colored rings marking the active selection and target.</dd><dt>Process</dt><dd>The characters run through their Animator Controllers in Unity, and the FMOD combat events play from the turn logic: ability callouts, hit impacts and environmental layers. This scene was used to test timing between animation and audio during playtests.</dd><dt>My contribution</dt><dd>Character models, rigging and animation; all audio in this scene</dd></dl>
           </div>
         </div>
       </article>
@@ -453,11 +454,11 @@ footer .wrap{display:flex;justify-content:center;align-items:center;flex-wrap:wr
         <div class="jv-two">
           <div>
             <div class="jv-h" style="margin-top:0">Tools and what I used them for</div>
-            <table class="tooltbl"><tr><td>FMOD</td><td>Parameter-driven audio events tied to combat state</td></tr><tr><td>Unity</td><td>Engine integration of audio, models and animation</td></tr><tr><td>Pro Tools</td><td>Recording and editing audio assets</td></tr><tr><td>Audacity</td><td>Editing and cleanup of audio assets</td></tr><tr><td>Maya</td><td>Low-poly character modeling and animation</td></tr><tr><td>Photoshop</td><td>Visual mockups during design</td></tr></table>
+            <table class="tooltbl"><tr><td>FMOD Studio</td><td>One event per action, multi instruments with random pitch and volume modulation, combat-state parameters and group mixer buses</td></tr><tr><td>Unity</td><td>FMOD for Unity integration, FBX import settings and Animator Controllers for battle actions</td></tr><tr><td>Pro Tools</td><td>Combat and magic sound design: layering with EQ 7-Band, Dyn3 Compressor/Limiter, Pitch II and D-Verb</td></tr><tr><td>Reaper</td><td>Recording and editing voice callouts with ReaEQ and ReaComp</td></tr><tr><td>Audacity</td><td>Noise reduction and click removal on recorded takes</td></tr><tr><td>Maya</td><td>Low-poly modeling (Image Plane, Extrude, Multi-Cut), flat-color materials, rigging, skinning and keyframe animation</td></tr><tr><td>Photoshop</td><td>World map layout mockups and territory map</td></tr></table>
           </div>
           <div>
             <div class="jv-h" style="margin-top:0">Results</div>
-            <ul class="jl"><li>Delivered 20+ original audio assets, all implemented through FMOD in Unity.</li><li>Combat audio responds to game state, with distinct sounds for each ability, hit and outcome.</li><li>Modeled and animated a roster of low-poly characters from concept art, consistent in style and polygon budget.</li><li>Contributed to the Alterra world map and level layouts alongside the game designer.</li></ul>
+            <ul class="jl"><li>Delivered 20+ original audio assets across combat, magic, voice and ambience, all implemented through FMOD in Unity.</li><li>Combat audio changes with game state, so each ability, hit, block and miss has a distinct, identifiable sound.</li><li>Separated physical and magic sound families so players can identify an action by sound without watching the animation.</li><li>Modeled, rigged and animated a roster of low-poly characters from concept art, consistent in style and polygon budget.</li><li>Set up the Maya-to-Unity pipeline for models and animation, with Animator Controllers triggered by the turn logic.</li><li>Contributed to the Alterra world map and level layouts alongside the game designer.</li></ul>
           </div>
         </div>
       </article>
